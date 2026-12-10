@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10131b">
+  <title>MicroDroid</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="system">
+    <header id="statusbar"><span>MicroDroid</span><span id="clock">--:--</span></header>
+    <main id="desktop">
+      <section id="home">
+        <div class="welcome"><div class="logo">M</div><h1>MicroDroid</h1><p>Seu pequeno sistema, direto no navegador</p></div>
+        <div id="app-grid" class="app-grid"></div>
+      </section>
+      <section id="windows" aria-live="polite"></section>
+    </main>
+    <nav id="dock"><button data-app="launcher" aria-label="Início">⌂</button><span>MicroDroid</span><button id="all-apps" aria-label="Aplicativos">▦</button></nav>
+  </div>
+  <script type="module" src="./core/boot.js"></script>
+</body>
+</html>
